@@ -1,0 +1,9 @@
+1. id: Displays current user's information.
+
+2. echo $SHELL: Showed that the current shell was zsh.
+
+3. pwd: Gave the current directory's address.
+
+4. ls -la: Displayed files, folders and hidden files.
+
+5. ping -c 4 google.com: Verified internet connectivity with latency information.

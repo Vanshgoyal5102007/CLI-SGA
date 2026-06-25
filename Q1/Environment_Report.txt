@@ -1,0 +1,9 @@
+1. User Identity: id command was used to identify user and group information.
+
+2. Active Shell: echo $SHELL displays the current shell.
+
+3. Current Directory: pwd displays the present/current working directory.
+
+4. List of files and directories in the workspace: ls -la displays all files and directories.
+
+5. Network Verification: ping command verifies internet connectivity.
